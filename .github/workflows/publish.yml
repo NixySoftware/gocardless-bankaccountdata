@@ -11,7 +11,7 @@ permissions:
 jobs:
     publish:
         name: Publish
-        uses: NixySoftware/.github/.github/workflows/publish.yml@966bb0899f0114a793234c6a5decf98954880643 # v0.6.3
+        uses: NixySoftware/.github/.github/workflows/publish.yml@d3576fd0dc63b47b0e8bb416084a6830fb8cf3ce # v0.6.4
         with:
             enable-rust: true
             enable-typescript: false
