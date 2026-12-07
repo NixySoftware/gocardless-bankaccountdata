@@ -18,7 +18,7 @@ permissions:
 jobs:
     release:
         name: Release
-        uses: NixySoftware/.github/.github/workflows/release.yml@d3576fd0dc63b47b0e8bb416084a6830fb8cf3ce # v0.6.4
+        uses: NixySoftware/.github/.github/workflows/release.yml@2774a0c258d37f410ea91a3a3b73585ab7ca3d31 # v0.6.5
         with:
             bump: ${{ inputs.bump }}
             bump-rust: true

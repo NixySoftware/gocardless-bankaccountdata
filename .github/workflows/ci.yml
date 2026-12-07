@@ -12,15 +12,15 @@ permissions:
 jobs:
     commits:
         name: Commits
-        uses: NixySoftware/.github/.github/workflows/commits.yml@d3576fd0dc63b47b0e8bb416084a6830fb8cf3ce # v0.6.4
+        uses: NixySoftware/.github/.github/workflows/commits.yml@2774a0c258d37f410ea91a3a3b73585ab7ca3d31 # v0.6.5
 
     rust:
         name: Rust
-        uses: NixySoftware/.github/.github/workflows/rust.yml@d3576fd0dc63b47b0e8bb416084a6830fb8cf3ce # v0.6.4
+        uses: NixySoftware/.github/.github/workflows/rust.yml@2774a0c258d37f410ea91a3a3b73585ab7ca3d31 # v0.6.5
 
     typescript:
         name: TypeScript
-        uses: NixySoftware/.github/.github/workflows/typescript.yml@d3576fd0dc63b47b0e8bb416084a6830fb8cf3ce # v0.6.4
+        uses: NixySoftware/.github/.github/workflows/typescript.yml@2774a0c258d37f410ea91a3a3b73585ab7ca3d31 # v0.6.5
         with:
             enable-lint: false
             enable-test: false

@@ -10,4 +10,4 @@ permissions:
 jobs:
     pull-request:
         name: Pull Request
-        uses: NixySoftware/.github/.github/workflows/pull-request.yml@d3576fd0dc63b47b0e8bb416084a6830fb8cf3ce # v0.6.4
+        uses: NixySoftware/.github/.github/workflows/pull-request.yml@2774a0c258d37f410ea91a3a3b73585ab7ca3d31 # v0.6.5
